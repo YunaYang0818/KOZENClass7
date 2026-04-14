@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=" "
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="KOZEN FINACIAL SDK Demo"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textAlignment="center"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:id="@+id/tv_status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="waiting for init"
+            android:padding="12dp"
+            android:background="#F0F0F0"
+            android:textSize="14sp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/tv_result"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:padding="12dp"
+            android:background="#E8F0FE"
+            android:textSize="13sp"
+            android:minHeight="80dp"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btn_init_sdk"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="INIT"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btn_inject_key"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Key Inject"
+            android:textStyle="bold"
+            android:enabled="false"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Card Detect"
+            android:textAlignment="center"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="16dp">
+
+            <Button
+                android:id="@+id/btn_contact_card"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="IC card"
+                android:layout_marginEnd="8dp"
+                android:enabled="false" />
+
+            <Button
+                android:id="@+id/btn_contactless_card"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Tap Card"
+                android:layout_marginEnd="8dp"
+                android:enabled="false" />
+
+            <Button
+                android:id="@+id/btn_magnetic_card"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Magnetic Card"
+                android:enabled="false" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btn_input_pin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Input PIN"
+            android:textStyle="bold"
+            android:enabled="false"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btn_hce_write"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="HCE Test"
+            android:textStyle="bold"
+            android:enabled="false"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 密码输入区域 -->
+        <LinearLayout
+            android:id="@+id/pin_input_layout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:background="#FFFFFF"
+            android:elevation="8dp"
+            android:padding="16dp"
+            android:layout_marginTop="8dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Please input PIN"
+                android:textAlignment="center"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="16dp" />
+
+            <EditText
+                android:id="@+id/et_pin_display"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:textAlignment="center"
+                android:textSize="24sp"
+                android:inputType="textPassword"
+                android:enabled="false"
+                android:background="#F0F0F0"
+                android:layout_marginBottom="16dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="8dp">
+                <Button android:id="@+id/custom_btn_1" android:layout_width="0dp" android:layout_height="70dp" android:layout_weight="1" android:text="1" android:textSize="24sp" android:layout_marginEnd="4dp" />
+                <Button android:id="@+id/custom_btn_2" android:layout_width="0dp" android:layout_height="70dp" android:layout_weight="1" android:text="2" android:textSize="24sp" android:layout_marginEnd="4dp" />
+                <Button android:id="@+id/custom_btn_3" android:layout_width="0dp" android:layout_height="70dp" android:layout_weight="1" android:text="3" android:textSize="24sp" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="8dp">
+                <Button android:id="@+id/custom_btn_4" android:layout_width="0dp" android:layout_height="70dp" android:layout_weight="1" android:text="4" android:textSize="24sp" android:layout_marginEnd="4dp" />
+                <Button android:id="@+id/custom_btn_5" android:layout_width="0dp" android:layout_height="70dp" android:layout_weight="1" android:text="5" android:textSize="24sp" android:layout_marginEnd="4dp" />
+                <Button android:id="@+id/custom_btn_6" android:layout_width="0dp" android:layout_height="70dp" android:layout_weight="1" android:text="6" android:textSize="24sp" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="8dp">
+                <Button android:id="@+id/custom_btn_7" android:layout_width="0dp" android:layout_height="70dp" android:layout_weight="1" android:text="7" android:textSize="24sp" android:layout_marginEnd="4dp" />
+                <Button android:id="@+id/custom_btn_8" android:layout_width="0dp" android:layout_height="70dp" android:layout_weight="1" android:text="8" android:textSize="24sp" android:layout_marginEnd="4dp" />
+                <Button android:id="@+id/custom_btn_9" android:layout_width="0dp" android:layout_height="70dp" android:layout_weight="1" android:text="9" android:textSize="24sp" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+                <Button android:id="@+id/custom_btn_clear" android:layout_width="0dp" android:layout_height="70dp" android:layout_weight="1" android:text="clear" android:textSize="18sp" android:layout_marginEnd="4dp" android:backgroundTint="#FF9800" />
+                <Button android:id="@+id/custom_btn_0" android:layout_width="0dp" android:layout_height="70dp" android:layout_weight="1" android:text="0" android:textSize="24sp" android:layout_marginEnd="4dp" />
+                <Button android:id="@+id/custom_btn_confirm" android:layout_width="0dp" android:layout_height="70dp" android:layout_weight="1" android:text="confirm" android:textSize="18sp" android:backgroundTint="#4CAF50" />
+            </LinearLayout>
+            <Button android:id="@+id/custom_btn_cancel" android:layout_width="match_parent" android:layout_height="50dp" android:text="cancel" android:textSize="16sp" android:layout_marginTop="8dp" android:backgroundTint="#F44336" />
+        </LinearLayout>
+
+
+
+    </LinearLayout>
+</ScrollView>
